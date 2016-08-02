@@ -1,5 +1,3 @@
-# Mobile
-
 ## examples (web)
 
 - http://bmcbride.github.io/bootleaf/
