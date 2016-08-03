@@ -1,9 +1,8 @@
 ## Leaflet
 
 - [internal browser/feature detection](http://leafletjs.com/reference.html#browser-touch): `L.Browser.` (mobile, touch, retina, ...)
-
+- [`leaflet-touch`](https://github.com/Leaflet/Leaflet/search?utf8=%E2%9C%93&q=leaflet-touch) CSS class, `(L.Browser.touch ? ' leaflet-touch' : '') +`
 - `@media (pointer: coarse) {`
-- `(L.Browser.touch ? ' leaflet-touch' : '') +`
 - Control.Layers.js:
 
   ````
@@ -15,6 +14,7 @@
       L.DomEvent.on(container, 'click', L.DomEvent.stopPropagation);
     }
   ````
+- ...
 
 ## Bootleaf
 
