@@ -46,8 +46,8 @@
       http://getbootstrap.com/css/#responsive-utilities + js?
 - search control expanded on load (Android 4.1 stock browser)
 - closing layer switcher and elevation control with touch on map adds a marker 
-- adding No-go doesn't work  
-  Leaflet.draw no mobile support? --> replace with [Leaflet.Editable](https://github.com/Leaflet/Leaflet.Editable) ("touch support")
+- adding No-go doesn't work - Leaflet.draw no mobile support?  
+  --> replace with [Leaflet.Editable](https://github.com/Leaflet/Leaflet.Editable) ("touch support"), wanted to do this anyway to get rid of edit/delete buttons and save/cancel confirmation, instead e.g. click to edit, ctrl-click to delete
 - Attribution too long (short static text with a "more..." link?)
 - routing:  
   - trailer shown on map drag (doesn't get removed)
