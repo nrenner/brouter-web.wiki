@@ -14,6 +14,14 @@
 - http://ionicframework.com
 - https://www.sencha.com/products/touch
 
+### Sidebar examples/alternatives
+
+- https://github.com/turbo87/leaflet-sidebar/
+- https://github.com/turbo87/sidebar-v2/
+- https://github.com/unbam/Leaflet.SlideMenu
+- http://upoi.org
+- http://öpnvkarte.de
+
 ## docs
 
 - https://developer.mozilla.org/en-US/docs/Web/CSS/@media
@@ -28,7 +36,6 @@
   with toggle for left pane, mode + alternative dropdown, selected stats
 - left pane as Accordion?  
   http://getbootstrap.com/javascript/#collapse-example-accordion
-
 
 ## issues/tasks
 
