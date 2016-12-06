@@ -1,6 +1,6 @@
 Comparison of URL formats used by routing services, looking at route points and percent encoding (see also PR [handling url encoded parameters #72](https://github.com/abrensch/brouter/pull/72))
 
-| Service | point sep. | lat/lon sep.  | unescaped chars | example (Berlin-Hamburg) | documentation |
+| Service | point sep. | lat/lon sep.  | unescaped chars | example (Berlin-Hamburg, decoded) | documentation |
 | --- | --- | --- | --- | --- | --- |
 | [openstreetmap.org](http://www.openstreetmap.org/directions?engine=mapzen_car&route=52.517%2C13.389%3B53.550%2C10.001#map=5/55.179/15.403) | ``;`` | ``,`` | | ``52.517,13.389;53.550,10.001`` |  |
 | [OSRM](http://map.project-osrm.org/?z=8&center=53.306262%2C12.197571&loc=52.517037%2C13.388860&loc=53.550341%2C10.000654&hl=en&alt=0) | ``&loc=`` | ``,`` |  | ``loc=52.517037,13.388860&loc=53.550341,10.000654`` |  |
