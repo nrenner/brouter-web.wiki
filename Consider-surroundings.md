@@ -55,7 +55,7 @@
 
 ### Open source libs and tools
 
-- [JTS Topology Suite](http://tsusiatsoftware.net/jts/main.html)
+- [JTS Topology Suite](https://github.com/locationtech/jts) ([old site](http://tsusiatsoftware.net/jts/main.html))
   - [Esri/geometry-api-java: The Esri Geometry API for Java](https://github.com/Esri/geometry-api-java)
 - [GeoSpace microservice](https://github.com/socrata-platform/geospace) (for Socrata SODA Server, archived)
   - [Efficient Streaming Vector Processing in Scala at Socrata](https://www.youtube.com/watch?v=vUCS44aiGpY&index=47&list=PLWW0CjV-TafaJlkE6Zq4OgXgb04TQfNiR) - JTS point in polygon, PreparedGeometry, compact coordinate storage
