@@ -13,7 +13,7 @@
   (me, 8 years ago)
 - [feature proposition: cycleway linked to roads - BRouter Group](https://groups.google.com/forum/#!msg/osm-android-bikerouting/l16BSJD2ro0/I26gEa1rDAAJ)
 - [routing through green/calm areas - BRouter Group](https://groups.google.com/forum/#!msg/osm-android-bikerouting/zkWJbT2tTkQ/cP61fsBpAwAJ)
-
+- [Avoid Areas? · #319](https://github.com/nrenner/brouter-web/issues/319) - avoid ways within `boundary=protected_area`
 
 ## Resources
 
