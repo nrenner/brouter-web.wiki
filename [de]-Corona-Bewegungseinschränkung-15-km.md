@@ -8,25 +8,11 @@
 
 # Beschlüsse
 
-## Bayern FAQ
+## Berlin
 
-> In Landkreisen und kreisfreien Städten mit einer Sieben-Tages-Inzidenz von über 200 Fällen pro 100.000 Einwohner sind touristische Tagesausflüge über einen Umkreis von 15 Kilometern um den **Wohnort (d.h. die politische Gemeinde)** hinaus untersagt.
+> Eine 15-Kilometer-Beschränkung gilt zunächst nicht. Innerhalb der Grenzen ihres Stadtstaats sollen sich die Berliner weiter frei bewegen können – müssen aber wegen der geltenden Ausgangsbeschränkungen auch weiter einen triftigen Grund dafür haben.
 
-> [...] Einschränkung des Bewegungsradius auf 15 km um den **Wohnort, also die Stadt oder das Dorf** [...]
-
-> Hierzu wird noch im Detail zu diskutieren sein, wie eine solche Beschränkung im Vollzug sinnvoll umgesetzt werden kann.
-
-https://www.stmi.bayern.de/miniwebs/coronavirus/faq/index.php
-
-## Brandenburg
-
-> Für sie seien touristische Reisen und Sport außerhalb eines Radius von 15 Kilometern um die **Kommune** künftig untersagt, sagte Ministerpräsident Dietmar Woidke (SPD) nach der Kabinettssitzung in Potsdam.
-
-https://www.zeit.de/wissen/gesundheit/2020-10/coronavirus-aktuell-neuinfektionen-covid-19-ausbreitung-live?liveblog._id=urn:newsml:localhost:2021-01-08T15:30:18.764062:e0b35fbb-d5ef-4191-846c-0e4997b91382__editorial
-
-> Der Bewegungsradius wird für touristische Ausflüge, Sport und Bewegung im Freien auf einen 15 Kilometer-Radius um den jeweiligen **Landkreis [sic!] / die kreisfreie Stadt** beschränkt, wenn dort eine 7-Tages-Inzidenz von über 200 vorliegt.
-
-https://www.brandenburg.de/sixcms/detail.php/bb1.c.691686.de
+https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakte-was-in-den-16-bundeslaendern-jetzt-gilt-a-a6cfa911-d652-43ef-aa4b-4278446dbe03
 
 ## Mecklenburg-Vorpommern
 
@@ -34,20 +20,92 @@ https://www.brandenburg.de/sixcms/detail.php/bb1.c.691686.de
 
 https://www.regierung-mv.de/Landesregierung/stk/Ministerpraesidentin/Regierungsbilanzen-und-Regierungserkl%C3%A4rungen/Corona2021/
 
-## Sachsen
-
-> Die 15-Kilometer-Regel gilt in Sachsen unverändert weiter für das Einkaufen und die Bewegung an der frischen Luft. 
-
-https://www.staatsregierung.sachsen.de/aus-dem-kabinett-4512.html
-
 
 # Verordnungen
+
+## Baden Württemberg
+
+> Baden-Württemberg wird die 15 Kilometer-Regelung nicht umsetzen.
+
+https://www.baden-wuerttemberg.de/de/service/aktuelle-infos-zu-corona/aktuelle-corona-verordnung-des-landes-baden-wuerttemberg/
+
+## Bayern
+
+> Wird in einem Landkreis oder einer kreisfreien Stadt der nach § 28a Abs. 3 Satz 12 IfSG bestimmte Inzidenzwert von 200 Neuinfektionen mit dem Coronavirus SARS-CoV-2 je 100 000 Einwohner innerhalb von sieben Tagen überschritten, so sind unbeschadet der §§ 2 und 3 touristische Tagesausflüge für Personen, die in dem betreffenden Landkreis oder der betreffenden kreisfreien Stadt wohnen, über einen Umkreis von 15 km um die **Wohnortgemeinde** hinaus untersagt. 
+
+https://www.verkuendung-bayern.de/baymbl/2021-5/
+
+## Berlin
+
+noch nicht aktualisiert
+
+https://www.berlin.de/corona/massnahmen/verordnung/
+
+## Brandenburg
+
+> (2) Sobald laut Veröffentlichung des Landesamtes für Arbeitsschutz, Verbraucherschutz und Gesundheit (https://kkm.brandenburg.de/kkm/de/corona/fallzahlen-land-brandenburg/) in einem Landkreis oder einer kreisfreien Stadt innerhalb der letzten sieben Tage pro 100 000 Einwohnerinnen und Einwohnern kumulativ mehr als 200 Neuinfektionen mit dem SARS-CoV-2-Virus vorliegen und die zuständige Behörde die Überschreitung in geeigneter Weise öffentlich bekanntgegeben hat, ist für die Einwohnerinnen und Einwohner des betreffenden Landkreises oder der betreffenden kreisfreien Stadt ab dem Tag der Bekanntgabe der Aufenthalt im öffentlichen Raum zur Ausübung von Sport nach Maßgabe des § 12 Absatz 2 Nummer 1 sowie zur Bewegung an der frischen Luft nur bis zu einem Umkreis von 15 Kilometern der betreffenden **Landkreis- oder Stadtgrenze** gestattet.
+
+https://bravors.brandenburg.de/verordnungen/4__sars_cov_2_eindv
+
+## Bremen
+
+Nicht erwähnt
+
+https://www.gesetzblatt.bremen.de/fastmedia/218/2021_01_08_GBl_Nr_0004_signed.pdf
+
+> Eine 15-Kilometer-Beschränkung im Falle hoher Infektionszahlen ist vom Senat nicht vorgesehen. Die Städte Bremen und Bremerhaven könnten sich im Bedarfsfall aber dafür entscheiden.
+
+https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakte-was-in-den-16-bundeslaendern-jetzt-gilt-a-a6cfa911-d652-43ef-aa4b-4278446dbe03
+
+## Hamburg
+
+Nicht erwähnt
+
+https://www.hamburg.de/verordnung/
+
+> Es gibt bislang keine Regelung.
+
+https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakte-was-in-den-16-bundeslaendern-jetzt-gilt-a-a6cfa911-d652-43ef-aa4b-4278446dbe03
+
+## Hessen
+
+> Einschränkung des Bewegungsradius auf den Umkreis von 15 Kilometern des **Wohnortes (politische Gemeinde)** für tagestouristische Ausflüge.
+
+https://www.hessen.de/fuer-buerger/corona-hessen/das-hessische-eskalationskonzept-im-ampelsystem
+
+## Mecklenburg-Vorpommern
+
+Noch nicht veröffentlicht
+
+https://www.regierung-mv.de/corona/Verordnungen-und-Dokumente/
 
 ## Niedersachsen
 
 > Die örtlich zuständigen Behörden können zudem in Bezug auf Landkreise und kreisfreie Städte mit einer 7-Tages-Inzidenz von 200 oder mehr Neuinfektionen je 100000 Einwohnerinnen und Einwohner den Bewegungsradius jeder Person auf 15 Kilometer um den **Wohnsitz** beschränken.
 
 https://www.niedersachsen.de/download/162602
+
+## Nordrhein Westfalen
+
+Nicht erwähnt
+
+https://www.mags.nrw/sites/default/files/asset/document/210107_coronaschvo_ab_11.01.2021.pdf
+
+> Die 15-km-Radius-Regel hat Nordrhein-Westfalen nicht aufgenommen. Kreise, deren 7-Tage-Inzidenz über 200 liegt, können in Absprache mit der Landesregierung selbst einen Bewegungsradius festlegen.
+
+https://www.zeit.de/politik/deutschland/2021-01/corona-regeln-bundeslaender-lockdown-kitas-schulen-ausgangsbeschraenkun#nordrhein-westfalen
+
+## Rheinland-Pfalz
+
+Nicht erwähnt
+
+https://corona.rlp.de/fileadmin/rlp-stk/pdf-Dateien/Corona/15._CoBeLVO/15._CoBeLVO.pdf
+
+## Saarland
+
+> (1) Übersteigt die Anzahl der Neuinfektionen mit dem SARS-CoV-2-Virus innerhalb eines Zeitraums von sieben Tagen pro 100.000 Einwohner in einem Landkreis oder im Regionalverband Saarbrücken an drei aufeinanderfolgenden Tagen den Wert von 200 (Sieben-­Tages-Inzidenz), ist es in dem jeweiligen Landkreis oder dem Regionalverband den Einwohnerinnen und Einwohnern untersagt, sich aus einem Umkreis von mehr als 15 Kilometern der **Wohnanschrift** oder der Anschrift des gewöhnlichen Aufenthaltes für tagestouristische Ausflüge hinauszubegeben.
+
+https://www.saarland.de/DE/portale/corona/service/rechtsverordnung-massnahmen/_documents/verordnung_stand-2021-01-08.html
 
 ## Sachsen
 
@@ -56,3 +114,27 @@ https://www.niedersachsen.de/download/162602
 > Sport und Bewegung im Freien im Umkreis von 15 Kilometern des **Wohnbereichs** [...]
 
 https://www.coronavirus.sachsen.de/amtliche-bekanntmachungen.html#a-8419
+
+## Sachsen-Anhalt
+
+> Der Radius von 15 km bestimmt sich als Umkreis ab der Grenze der **Gemeinde oder Verbandsgemeinde des Wohnortes** der betroffenen Person.
+
+https://coronavirus.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/Geteilte_Ordner/Corona_Verordnungen/Dokumente/9._VO_Lesefassung_8.1..pdf
+
+## Schleswig-Holstein
+
+Ggf. durch Kreise zu erlassen
+
+> (2) Die Befugnis der zuständigen Behörden, weitergehende Maßnahmen zum Schutz vor Infektionen nach dem Infektionsschutzgesetz zu treffen, bleibt von dieser Verordnung unberührt. Dies gilt insbesondere für Betretungsverbote zur Regulierung des Tagestourismus oder Einschränkungen des Bewegungsradius, um das Infektionsgeschehen kontrollieren zu können.
+
+https://www.schleswig-holstein.de/DE/Schwerpunkte/Coronavirus/Erlasse/210108_CoronaVO.html
+
+## Thüringen
+
+> Jede Person ist angehalten, Versorgungsgänge für die Gegenstände des täglichen Bedarfs und der Grundversorgung, die Inanspruchnahme sonstiger Dienstleistungen sowie Aktivitäten, die der Erholung oder individuellen sportlichen Betätigung dienen, innerhalb einer Entfernung von nicht mehr als 15 km vom **Wohnort** zu erledigen.
+
+https://www.tmasgff.de/covid-19/sonderverordnung
+
+> Alle Personen sind angehalten, Besorgungen des täglichen Bedarfs (Einkäufe etc.) sowie Aktivitäten im Freien (Erholung, Sport) **wohnortnah**, das heißt innerhalb einer Entfernung von bis zu 15 km zu erledigen.
+
+https://www.tmasgff.de/covid-19/faq#c969
