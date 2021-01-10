@@ -1,4 +1,4 @@
-*Erwähnung nur, wenn genauere Definition von "Wohnort", oder Verordnung. Hervorhebungen von mir.*
+*Hervorhebungen von mir.*
 
 # Links
 
