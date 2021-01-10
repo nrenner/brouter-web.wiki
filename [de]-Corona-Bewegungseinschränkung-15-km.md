@@ -3,6 +3,7 @@
 # Links
 
 - [Corona-Regeln: Diese Corona-Verschärfungen kommen in den Bundesländern | ZEIT ONLINE](https://www.zeit.de/politik/deutschland/2021-01/corona-regeln-bundeslaender-lockdown-kitas-schulen-ausgangsbeschraenkun#sachsen)
+- [Corona-Regeln: Schulen, Kitas, Kontakte - was in den 16 Bundesländern jetzt gilt - DER SPIEGEL](https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakte-was-in-den-16-bundeslaendern-jetzt-gilt-a-a6cfa911-d652-43ef-aa4b-4278446dbe03)
 - [Bundesrechtsanwaltskammer ~ Bundes- und Landesverordnungen/Erlasse und Allgemeinverfügungen der Länder](https://brak.de/die-brak/coronavirus/uebersicht-covid19vo-der-laender/)
 - [Corona-Regeln in den Bundesländern](https://www.bundesregierung.de/breg-de/themen/coronavirus/corona-bundeslaender-1745198)
 
