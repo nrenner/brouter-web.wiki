@@ -6,6 +6,35 @@
 - [Bundesrechtsanwaltskammer ~ Bundes- und Landesverordnungen/Erlasse und Allgemeinverfügungen der Länder](https://brak.de/die-brak/coronavirus/uebersicht-covid19vo-der-laender/)
 - [Corona-Regeln in den Bundesländern](https://www.bundesregierung.de/breg-de/themen/coronavirus/corona-bundeslaender-1745198)
 
+# Zusammenfassung
+
+*Bezeichnung/Definition Wohnort in Klammern*
+
+Adresse
+- Mecklenburg-Vorpommern (eigene Wohnung)
+- Niedersachsen (Wohnsitz)
+- Saarland (Wohnanschrift)
+- Sachsen (Wohnbereichs)
+
+Gemeinde
+- Bayern (Wohnortgemeinde)
+- Hessen (Wohnortes (politische Gemeinde))
+- Sachsen-Anhalt (Gemeinde oder Verbandsgemeinde des Wohnortes)
+- Thüringen (Wohnort) (?)
+
+Kreis
+- Brandenburg (Landkreis- oder Stadtgrenze)
+
+Nicht umgesetzt, ggf. durch Kreise
+- Baden Württemberg
+- Berlin
+- Bremen
+- Hamburg
+- Nordrhein Westfalen
+- Rheinland-Pfalz
+- Schleswig-Holstein
+
+
 # Verordnungen
 
 ## Baden Württemberg
