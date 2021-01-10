@@ -6,21 +6,6 @@
 - [Bundesrechtsanwaltskammer ~ Bundes- und Landesverordnungen/Erlasse und Allgemeinverfügungen der Länder](https://brak.de/die-brak/coronavirus/uebersicht-covid19vo-der-laender/)
 - [Corona-Regeln in den Bundesländern](https://www.bundesregierung.de/breg-de/themen/coronavirus/corona-bundeslaender-1745198)
 
-# Beschlüsse
-
-## Berlin
-
-> Eine 15-Kilometer-Beschränkung gilt zunächst nicht. Innerhalb der Grenzen ihres Stadtstaats sollen sich die Berliner weiter frei bewegen können – müssen aber wegen der geltenden Ausgangsbeschränkungen auch weiter einen triftigen Grund dafür haben.
-
-https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakte-was-in-den-16-bundeslaendern-jetzt-gilt-a-a6cfa911-d652-43ef-aa4b-4278446dbe03
-
-## Mecklenburg-Vorpommern
-
-> Und in den Gegenden mit einer Inzidenz von über 200 müssen die Menschen in einem Radius von 15 Kilometern rund um ihre **Wohnung** bleiben. So, wie es in Sachsen jetzt schon gilt.
-
-https://www.regierung-mv.de/Landesregierung/stk/Ministerpraesidentin/Regierungsbilanzen-und-Regierungserkl%C3%A4rungen/Corona2021/
-
-
 # Verordnungen
 
 ## Baden Württemberg
@@ -37,9 +22,15 @@ https://www.verkuendung-bayern.de/baymbl/2021-5/
 
 ## Berlin
 
-noch nicht aktualisiert
+Nicht erwähnt
 
 https://www.berlin.de/corona/massnahmen/verordnung/
+
+> Eine 15-Kilometer-Beschränkung gilt zunächst nicht. Innerhalb der Grenzen ihres Stadtstaats sollen sich die Berliner weiter frei bewegen können – müssen aber wegen der geltenden Ausgangsbeschränkungen auch weiter einen triftigen Grund dafür haben.
+
+https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakte-was-in-den-16-bundeslaendern-jetzt-gilt-a-a6cfa911-d652-43ef-aa4b-4278446dbe03
+
+Unklar, was die Quelle für "Innerhalb der Grenzen ihres Stadtstaats" beim Spiegel ist.
 
 ## Brandenburg
 
@@ -78,6 +69,10 @@ https://www.hessen.de/fuer-buerger/corona-hessen/das-hessische-eskalationskonzep
 Noch nicht veröffentlicht
 
 https://www.regierung-mv.de/corona/Verordnungen-und-Dokumente/
+
+> Die Bürgerinnen und Bürger dürfen in dieser Zeit einen Radius von 15 Kilometern un die **eigene Wohnung** nicht ohne triftigen Grund überschreiten.
+
+https://www.regierung-mv.de/corona/Corona%E2%80%93Beschluss-08.01.2020/
 
 ## Niedersachsen
 
