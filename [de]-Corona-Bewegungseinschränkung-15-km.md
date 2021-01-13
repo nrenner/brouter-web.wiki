@@ -13,28 +13,32 @@
 *Bezeichnung/Definition Wohnort in Klammern*
 
 Adresse
-- Mecklenburg-Vorpommern (eigene Wohnung)
-- Niedersachsen (Wohnsitz)
-- Saarland (Wohnanschrift)
-- Sachsen (Wohnbereichs)
+- [Mecklenburg-Vorpommern](#mecklenburg-vorpommern) (eigene Wohnung)
+- [Niedersachsen](#niedersachsen) (Wohnsitz)
+- [Saarland](#saarland) (Wohnanschrift)
+- [Sachsen](#sachsen) (Wohnbereichs)
 
 Gemeinde
-- Bayern (Wohnortgemeinde)
-- Hessen (Wohnortes (politische Gemeinde))
-- Sachsen-Anhalt (Gemeinde oder Verbandsgemeinde des Wohnortes)
-- Thüringen (Wohnort) (?)
+- [Bayern](#bayern) (Wohnortgemeinde)
+- [Berlin](#berlin) (Stadtgrenze)
+- [Hessen](#hessen) (Wohnortes (politische Gemeinde))
+- [Sachsen-Anhalt](#sachsen-anhalt) (Gemeinde oder Verbandsgemeinde des Wohnortes)
+- [Thüringen](#thüringen) (Wohnort) (?)
 
-Kreis
-- Brandenburg (Landkreis- oder Stadtgrenze)
+Landkreis
+- [Brandenburg](#brandenburg) (Landkreis- oder Stadtgrenze)
 
-Nicht umgesetzt, ggf. durch Kreise
-- Baden Württemberg
-- Berlin
-- Bremen
-- Hamburg
-- Nordrhein Westfalen
-- Rheinland-Pfalz
-- Schleswig-Holstein
+Nicht erwähnt, ggf. durch Landkreise/Kommune umgesetzt
+- [Rheinland-Pfalz](#rheinland-pfalz) (kein Automatismus, wird mit Landkreis/Kommune verabredet)
+
+Nicht erwähnt, ggf. durch Landkreise
+- [Bremen](#bremen)
+- [Hamburg](#hamburg)
+- [Nordrhein Westfalen](#nordrhein-westfalen)
+- [Schleswig-Holstein](#schleswig-holstein)
+
+Nicht umgesetzt, explizit abgelehnt
+- [Baden Württemberg](#baden-württemberg)
 
 
 # Verordnungen
@@ -57,11 +61,9 @@ Nicht erwähnt
 
 https://www.berlin.de/corona/massnahmen/verordnung/
 
-> Eine 15-Kilometer-Beschränkung gilt zunächst nicht. Innerhalb der Grenzen ihres Stadtstaats sollen sich die Berliner weiter frei bewegen können – müssen aber wegen der geltenden Ausgangsbeschränkungen auch weiter einen triftigen Grund dafür haben.
+> Berlinerinnen und Berliner dürfen sich von der Stadtgrenze künftig nur noch 15 Kilometer entfernen. 
 
-https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakte-was-in-den-16-bundeslaendern-jetzt-gilt-a-a6cfa911-d652-43ef-aa4b-4278446dbe03
-
-Unklar, was die Quelle für "Innerhalb der Grenzen ihres Stadtstaats" beim Spiegel ist.
+[Berliner Senat einigt sich auf Einschränkung der Bewegungsfreiheit](https://www.zeit.de/wissen/gesundheit/2020-10/coronavirus-aktuell-neuinfektionen-covid-19-ausbreitung-live?liveblog._id=urn:newsml:localhost:2021-01-12T14:22:48.638940:b2877725-dc67-4b18-ab54-5c6b7113b7a4__editorial)
 
 ## Brandenburg
 
@@ -126,6 +128,14 @@ https://www.zeit.de/politik/deutschland/2021-01/corona-regeln-bundeslaender-lock
 Nicht erwähnt
 
 https://corona.rlp.de/fileadmin/rlp-stk/pdf-Dateien/Corona/15._CoBeLVO/15._CoBeLVO.pdf
+
+> Für die Bürger bedeutet das, dass sie sich zum Beispiel für Ausflüge nicht weiter als 15 Kilometer vom Stadtgebiet entfernen dürfen. 
+
+[Worms setzt 15-Kilometer-Regel um - SWR Aktuell](https://www.swr.de/swraktuell/rheinland-pfalz/mainz/worms-bewegungsradius-corona-15-kilometer-100.html)
+
+> [...] es gäbe keinen "Automatismus", nach dem die Regelung wirksam werde [...] Dann werden mit dem jeweils betroffenen Landkreis - oder der Kommune - "gemeinsam erarbeitet", welche weiteren Schritte konkret verabredet werden. [...]
+
+[Bewegungsradius wird für Corona-Hotspots in Rheinland-Pfalz eingeschränkt - SWR Aktuell](https://www.swr.de/swraktuell/rheinland-pfalz/bewegungsradius-regelung-corona-100.html)
 
 ## Saarland
 
