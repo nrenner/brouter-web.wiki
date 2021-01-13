@@ -22,20 +22,22 @@ Gemeinde
 - [Bayern](#bayern) (Wohnortgemeinde)
 - [Berlin](#berlin) (Stadtgrenze)
 - [Hessen](#hessen) (Wohnortes (politische Gemeinde))
-- [Sachsen-Anhalt](#sachsen-anhalt) (Gemeinde oder Verbandsgemeinde des Wohnortes)
 - [Thüringen](#thüringen) (Wohnort) (?)
+
+Verbandsgemeinde oder Gemeinde
+- [Sachsen-Anhalt](#sachsen-anhalt) (Gemeinde oder Verbandsgemeinde des Wohnortes)
 
 Landkreis
 - [Brandenburg](#brandenburg) (Landkreis- oder Stadtgrenze)
 
-Nicht erwähnt, ggf. durch Landkreise/Kommune umgesetzt
+Nicht umgesetzt, ggf. durch Landkreise/Kommune 
+- [Nordrhein Westfalen](#nordrhein-westfalen)
 - [Rheinland-Pfalz](#rheinland-pfalz) (kein Automatismus, wird mit Landkreis/Kommune verabredet)
+- [Schleswig-Holstein](#schleswig-holstein) (Befugnis der zuständigen Behörden)
 
-Nicht erwähnt, ggf. durch Landkreise
+Nicht umgesetzt
 - [Bremen](#bremen)
 - [Hamburg](#hamburg)
-- [Nordrhein Westfalen](#nordrhein-westfalen)
-- [Schleswig-Holstein](#schleswig-holstein)
 
 Nicht umgesetzt, explizit abgelehnt
 - [Baden Württemberg](#baden-württemberg)
@@ -77,6 +79,10 @@ Nicht erwähnt
 
 https://www.gesetzblatt.bremen.de/fastmedia/218/2021_01_08_GBl_Nr_0004_signed.pdf
 
+> Auf die 15-Kilometer-Regel wird vorerst verzichtet.
+
+[Corona-Regeln der Bundesländer: Lockdown mit Löchern - was wo gilt | tagesschau.de](https://www.tagesschau.de/inland/gesellschaft/lockdown-regeln-bundeslaender-101.html)
+
 > Eine 15-Kilometer-Beschränkung im Falle hoher Infektionszahlen ist vom Senat nicht vorgesehen. Die Städte Bremen und Bremerhaven könnten sich im Bedarfsfall aber dafür entscheiden.
 
 https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakte-was-in-den-16-bundeslaendern-jetzt-gilt-a-a6cfa911-d652-43ef-aa4b-4278446dbe03
@@ -99,9 +105,9 @@ https://www.hessen.de/fuer-buerger/corona-hessen/das-hessische-eskalationskonzep
 
 ## Mecklenburg-Vorpommern
 
-Noch nicht veröffentlicht
+> Die zuständigen Behörden sind berechtigt, in Abhängigkeit vom jeweiligen Infektionsgeschehen wei-tergehende infektionsschutzrechtliche Maßnahmen zu treffen. Dabei ist der Erlass des Ministeriumsfür Wirtschaft, Arbeit und Gesundheit zur MV-Corona-Ampel in seiner jeweils gültigen Fassung zu beachten.
 
-https://www.regierung-mv.de/corona/Verordnungen-und-Dokumente/
+https://www.regierung-mv.de/static/Regierungsportal/Portalredaktion/Inhalte/Corona/Corona-Verordnung.pdf
 
 > Die Bürgerinnen und Bürger dürfen in dieser Zeit einen Radius von 15 Kilometern un die **eigene Wohnung** nicht ohne triftigen Grund überschreiten.
 
