@@ -57,6 +57,8 @@ https://www.baden-wuerttemberg.de/de/service/aktuelle-infos-zu-corona/aktuelle-c
 
 https://www.verkuendung-bayern.de/baymbl/2021-5/
 
+[Verwaltungsgerichtshof in Bayern kippt 15-Kilometer-Regel in Bayern - DER SPIEGEL](https://www.spiegel.de/politik/deutschland/corona-massnahmen-verwaltungsgerichtshof-kippt-15-kilometer-regel-in-bayern-a-3213ea2b-0bd6-4270-a48e-d7539c075202#ref=rss)
+
 ## Berlin
 
 Nicht erwähnt
