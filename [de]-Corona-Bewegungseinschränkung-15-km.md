@@ -19,7 +19,7 @@ Adresse
 - [Sachsen](#sachsen) (Wohnbereichs)
 
 Gemeinde
-- [Bayern](#bayern) (Wohnortgemeinde)
+- ~~[Bayern](#bayern) (Wohnortgemeinde)~~ *vorübergehend gekippt*
 - [Berlin](#berlin) (Stadtgrenze)
 - [Thüringen](#thüringen) (Wohnort) (?)
 
@@ -53,6 +53,8 @@ Nicht umgesetzt, Sperrung touristischer Ziele
 https://www.baden-wuerttemberg.de/de/service/aktuelle-infos-zu-corona/aktuelle-corona-verordnung-des-landes-baden-wuerttemberg/
 
 ## Bayern
+
+[Gericht kippt 15-Kilometer-Regel vorläufig - Bayern - SZ.de](https://www.sueddeutsche.de/bayern/gesundheit-muenchen-gericht-kippt-15-kilometer-regel-vorlaeufig-dpa.urn-newsml-dpa-com-20090101-210126-99-176713)
 
 > Wird in einem Landkreis oder einer kreisfreien Stadt der nach § 28a Abs. 3 Satz 12 IfSG bestimmte Inzidenzwert von 200 Neuinfektionen mit dem Coronavirus SARS-CoV-2 je 100 000 Einwohner innerhalb von sieben Tagen überschritten, so sind unbeschadet der §§ 2 und 3 touristische Tagesausflüge für Personen, die in dem betreffenden Landkreis oder der betreffenden kreisfreien Stadt wohnen, über einen Umkreis von 15 km um die **Wohnortgemeinde** hinaus untersagt. 
 
