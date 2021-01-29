@@ -21,7 +21,6 @@ Adresse
 Gemeinde
 - [Bayern](#bayern) (Wohnortgemeinde)
 - [Berlin](#berlin) (Stadtgrenze)
-- [Hessen](#hessen) (Wohnortes (politische Gemeinde))
 - [Thüringen](#thüringen) (Wohnort) (?)
 
 Verbandsgemeinde oder Gemeinde
@@ -42,6 +41,8 @@ Nicht umgesetzt
 Nicht umgesetzt, explizit abgelehnt
 - [Baden Württemberg](#baden-württemberg)
 
+Nicht umgesetzt, Sperrung touristischer Ziele
+- [Hessen](#hessen) (Wohnortes (politische Gemeinde))
 
 # Verordnungen
 
@@ -101,7 +102,9 @@ https://www.spiegel.de/panorama/gesellschaft/corona-regeln-schulen-kitas-kontakt
 
 ## Hessen
 
-> Einschränkung des Bewegungsradius auf den Umkreis von 15 Kilometern des **Wohnortes (politische Gemeinde)** für tagestouristische Ausflüge.
+> Sperrung im Einzelnen zu bestimmender publikumsträchtiger Ausflugsziele durch geeignete Maßnahmen
+
+*gestrichen:* ~~Einschränkung des Bewegungsradius auf den Umkreis von 15 Kilometern des **Wohnortes (politische Gemeinde)** für tagestouristische Ausflüge.~~
 
 https://www.hessen.de/fuer-buerger/corona-hessen/das-hessische-eskalationskonzept-im-ampelsystem
 
