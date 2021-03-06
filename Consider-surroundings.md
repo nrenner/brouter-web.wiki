@@ -25,6 +25,8 @@
 - [The Shortest Path to Happiness: Recommending Beautiful, Quiet, and Happy Routes in the City](http://arxiv.org/abs/1407.1031)
   - source: [Forget the Shortest Route Across a City; New Algorithm Finds the Most Beautiful (MIT Technology Review)](http://www.technologyreview.com/view/528836/forget-the-shortest-route-across-a-city-new-algorithm-finds-the-most-beautiful/?utm_campaign=socialsync&utm_medium=social-post&utm_source=twitter)
 - [Ist die Schönheit der Landschaft errechenbar? – Entwicklung einer Methode zur flächendeckenden Vorbewertung des Landschaftsbildes](http://www.agit.at/php_files/myagit/papers/2010/7909.pdf) - (no longer online?)
+- [Quiet route planning for pedestrians in traffic noise polluted environments (GIScience)](http://k1z.blog.uni-heidelberg.de/2020/07/15/quiet-route-planning-for-pedestrians-in-traffic-noise-polluted-environments/)
+- [Lärmlayer? (OSM Forum Germany)](https://forum.openstreetmap.org/viewtopic.php?id=70117)
 - [How Trail Router works - Green routing](https://trailrouter.com/blog/how-trail-router-works/#green-routing)
 
 ## Example applications
