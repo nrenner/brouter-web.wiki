@@ -25,12 +25,13 @@
 - [The Shortest Path to Happiness: Recommending Beautiful, Quiet, and Happy Routes in the City](http://arxiv.org/abs/1407.1031)
   - source: [Forget the Shortest Route Across a City; New Algorithm Finds the Most Beautiful (MIT Technology Review)](http://www.technologyreview.com/view/528836/forget-the-shortest-route-across-a-city-new-algorithm-finds-the-most-beautiful/?utm_campaign=socialsync&utm_medium=social-post&utm_source=twitter)
 - [Ist die Schönheit der Landschaft errechenbar? – Entwicklung einer Methode zur flächendeckenden Vorbewertung des Landschaftsbildes](http://www.agit.at/php_files/myagit/papers/2010/7909.pdf) - (no longer online?)
-
+- [How Trail Router works - Green routing](https://trailrouter.com/blog/how-trail-router-works/#green-routing)
 
 ## Example applications
 
 ### Proprietary
 
+- [Trail Router](https://trailrouter.com/)
 - [Walks.IO](http://walks.io/)
 
 ### Open Source
@@ -69,6 +70,21 @@
 - [Walks.IO presentation](https://t.co/pSP51IuNud) -  
   "Initially used PostGIS, but that was too slow. So implemented a JTS based RTree server in Java".
 - [How to get predominant land use for given area? / Questions and Answers / OpenStreetMap Forum](https://forum.openstreetmap.org/viewtopic.php?id=24738)
+- [How Trail Router works - Green routing](https://trailrouter.com/blog/how-trail-router-works/#green-routing)
+  ```
+  SELECT
+      l.osm_id,
+      sum(
+          st_area(st_intersection(ST_Buffer(l.way, 30), p.way))
+          /
+          st_area(ST_Buffer(l.way, 30))
+      ) as green_fraction
+  FROM planet_osm_line AS l
+  INNER JOIN planet_osm_polygon AS p ON ST_Intersects(l.way, ST_Buffer(p.way,30))
+  WHERE p.natural in ('water', ...) or p.landuse in ('forest', ...) or ...
+  GROUP BY l.osm_id
+
+  ```
 
 
 ## BRouter preprocessor integration
