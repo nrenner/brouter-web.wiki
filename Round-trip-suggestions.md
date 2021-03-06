@@ -11,7 +11,7 @@
 
 - [Efficient Computation of Jogging Routes](http://i11www.iti.uni-karlsruhe.de/extra/publications/gpwz-ecjr-13.pdf) -  
   "Given source vertex s and length L, it asks for a cycle (containing s) that approximates L while considering niceness criteria such as the surrounding area, shape of the route, and its complexity."
-- [How Trail Router works](https://trailrouter.com/blog/how-trail-router-works/)
+- [How Trail Router works](https://trailrouter.com/blog/how-trail-router-works/#round-trip-routing)
 
 ## Example applications
 
