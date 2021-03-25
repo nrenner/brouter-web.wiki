@@ -1,4 +1,4 @@
-# FAQ - Frequenty asked questions
+# FAQ - Frequently asked questions
 
 ## Why does BRouter route over closed bridge or way with access=no?
 
