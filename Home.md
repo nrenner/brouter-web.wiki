@@ -1,1 +1,1 @@
-Welcome to the brouter-web wiki!
+- [Help](https://github.com/nrenner/brouter-web/wiki/Help)
