@@ -5,14 +5,14 @@
 | `Esc` | exit draw mode or close dialog |
 | `Z` | remove last point from route (“undo”) |
 | `M` | hide route temporarily (as long as key is down) |
-| `P` | insert „Point of Interest“ (`Esc` exists this mode) |
+| `P` | insert „Point of Interest“ (`Esc` exits this mode) |
 | `+`, `-` | zoom map |
 | `←`, `→`, `↓`, `↑` | move map |
 | `L` | center current position (geolocation browser-feature) |
 | `F` | search for locations |
 | `R` | reverse route |
-| `N` | draw „No Go Area“ (`Esc` exists this mode) |
-| `Shift-N` | load “No Go Area” |
+| `N` | draw „No Go Area“ (`Esc` exits this mode) |
+| `Shift+N` | load “No Go Area” |
 | `Backspace` | delete route |
 | `C` | toggle through color-coding modes |
 | `S` | activate/deactivate Strava layer (if configured) |
@@ -20,8 +20,8 @@
 | `G` | switch routing profile |
 | `X` | export route |
 | `O` | load track |
-| `Shift-O` | load track as route |
+| `Shift+O` | load track as route |
 | `H` | show “About” dialog |
 | `T` | toggle sidebar |
-| `Shift-T` | switch tabs in sidebar |
+| `Shift+T` | switch tabs in sidebar |
 | `I` | draw allowed zone |
