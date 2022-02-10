@@ -28,6 +28,9 @@
 - [Quiet route planning for pedestrians in traffic noise polluted environments (GIScience)](http://k1z.blog.uni-heidelberg.de/2020/07/15/quiet-route-planning-for-pedestrians-in-traffic-noise-polluted-environments/)
 - [Lärmlayer? (OSM Forum Germany)](https://forum.openstreetmap.org/viewtopic.php?id=70117)
 - [How Trail Router works - Green routing](https://trailrouter.com/blog/how-trail-router-works/#green-routing)
+- [Mapping the bicycle environment](https://www.bicycleuserexperience.com/post/mapping-the-bicycling-environment)
+
+
 
 ## Example applications
 
