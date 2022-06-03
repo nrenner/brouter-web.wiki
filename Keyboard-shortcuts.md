@@ -25,3 +25,5 @@
 | `T` | toggle sidebar |
 | `Shift+T` | switch tabs in sidebar |
 | `I` | draw allowed zone |
+| `B` | toggle straight line (when draw mode active) |
+| `Shift+Click` | append straight line (when draw mode active) |
