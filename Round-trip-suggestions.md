@@ -5,7 +5,7 @@
 
 - [Round trip routing - BRouter Group](https://groups.google.com/d/msg/osm-android-bikerouting/DTP7jymJH1E/gFdnR13VCAAJ)
 - [Plan a round trip · Issue #236 · nrenner/brouter-web](https://github.com/nrenner/brouter-web/issues/236)
-
+- [Generate random route automatically - BRouter Group](https://groups.google.com/g/osm-android-bikerouting/c/Rmi8BwRd-M4)
 
 ## Resources
 
@@ -26,7 +26,7 @@
 
 ### Open Source
 
-- Graphhopper (https://kurviger.de/; Apache-2.0 License, incompatible to MIT)
+- Graphhopper (https://kurviger.de/; :no_entry: Apache-2.0 License, incompatible to MIT)
   - [Random Round Tours #582](https://github.com/graphhopper/graphhopper/pull/582)
   - [Improvement for roundtrip calculation #709](https://github.com/graphhopper/graphhopper/pull/709/files)
 - [POI Tour](https://github.com/fabioscala/poitour) - Personalisierter Tourenplaner für Fussgänger (Travelling Salesman, OSRM, osm2pgsql DB; Python; MIT License)
