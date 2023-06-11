@@ -27,3 +27,4 @@
 | `I` | draw allowed zone |
 | `B` | toggle straight line (when draw mode active) |
 | `Shift+Click` | append straight line (when draw mode active) |
+| `A` | Share actions (QR Code, copy link to route, etc. |
